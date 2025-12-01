@@ -1,0 +1,11 @@
+# ninja log v6
+45	709	7689640880392167	build.ninja	16a2a0e3cda90bcb
+65	964	7689611881252580	CMakeFiles/Image_Editor.dir/SharpenFilter.cpp.obj	f006c8c85915c5d7
+47	1002	7689611881066162	CMakeFiles/Image_Editor.dir/ConvolutionFilter.cpp.obj	b40882584200850b
+38	1083	7689611880975746	CMakeFiles/Image_Editor.dir/main.cpp.obj	740d93b6a90c037c
+967	1497	7689611890266305	CMakeFiles/Image_Editor.dir/Adjustments.cpp.obj	f7cca13b9223a14d
+52	985	7689611881126385	CMakeFiles/Image_Editor.dir/BoxBlurFilter.cpp.obj	e24f1d2f7cd09298
+59	1088	7689611881192779	CMakeFiles/Image_Editor.dir/SobelFilter.cpp.obj	5efbb08fe4c2cba3
+43	1907	7689611881030516	CMakeFiles/Image_Editor.dir/Image.cpp.obj	e5440768bbfb9783
+985	4765	7689611890446471	CMakeFiles/Image_Editor.dir/Editor.cpp.obj	b3b044c0dde673ea
+4766	6279	7689611928257576	Image_Editor.exe	168a972b4fbc404e
