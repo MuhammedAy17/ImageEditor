@@ -1,0 +1,7 @@
+{
+  "input": "tests/input.jpg",
+  "output": "output/box_blur_tall.png",
+  "operations": [
+    { "type": "box", "width": 1, "height": 15 }
+  ]
+}

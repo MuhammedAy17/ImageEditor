@@ -1,0 +1,10 @@
+{
+  "input": "tests/input.jpg",
+  "output": "output/adjusted_all.png",
+  "display": true,
+  "operations": [
+    { "type": "brightness", "value": 0.15 },
+    { "type": "contrast",   "value": 0.3 },
+    { "type": "saturation", "value": 0.5 }
+  ]
+}

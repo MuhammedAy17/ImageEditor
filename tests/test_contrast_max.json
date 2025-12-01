@@ -1,0 +1,7 @@
+{
+  "input": "tests/input.jpg",
+  "output": "output/contrast_max.png",
+  "operations": [
+    { "type": "contrast", "value": 1.0 }
+  ]
+}

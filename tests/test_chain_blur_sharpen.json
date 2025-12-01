@@ -1,0 +1,8 @@
+{
+  "input": "tests/input.jpg",
+  "output": "output/blur_sharpen.png",
+  "operations": [
+    { "type": "box", "width": 3, "height": 3 },
+    { "type": "sharpen", "alpha": 1.3, "radius": 1 }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "input": "tests/input.jpg",
+  "output": "output/sobel_greyscale.png",
+  "operations": [
+    { "type": "saturation", "value": -1 },
+    { "type": "sobel" }
+  ]
+}

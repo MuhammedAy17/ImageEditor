@@ -1,0 +1,7 @@
+{
+  "input": "tests/input.jpg",
+  "output": "output/edges.png",
+  "operations": [
+    { "type": "sobel" }
+  ]
+}

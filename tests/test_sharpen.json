@@ -1,0 +1,7 @@
+{
+  "input": "tests/input.jpg",
+  "output": "output/sharpened.png",
+  "operations": [
+    { "type": "sharpen", "alpha": 1.5, "radius": 2 }
+  ]
+}

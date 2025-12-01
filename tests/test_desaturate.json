@@ -1,0 +1,7 @@
+{
+  "input": "tests/input.jpg",
+  "output": "output/desaturated.png",
+  "operations": [
+    { "type": "saturation", "value": -1 }
+  ]
+}
