@@ -1,3 +1,0 @@
-C:/Users/Muham/OneDrive/Desktop/Image Editor/cmake-build-debug/CMakeFiles/Image_Editor.dir
-C:/Users/Muham/OneDrive/Desktop/Image Editor/cmake-build-debug/CMakeFiles/edit_cache.dir
-C:/Users/Muham/OneDrive/Desktop/Image Editor/cmake-build-debug/CMakeFiles/rebuild_cache.dir
